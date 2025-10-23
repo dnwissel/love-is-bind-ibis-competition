@@ -1,0 +1,16 @@
+name: ibis-r-env
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - r-base=4.4.3
+  - r-readr
+  - r-dplyr
+  - r-rtracklayer
+  - r-devtools
+  - bioconductor-biostrings
+  - bioconductor-bsgenome.hsapiens.ucsc.hg38.masked
+  - r-matrix
+  - r-progress
+  - r-gkmsvm=0.83.0

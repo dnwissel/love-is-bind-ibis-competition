@@ -1,0 +1,11 @@
+name: ibis-python-env
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pandas
+  - catboost=1.2.8
+  - scikit-learn=1.7.2
+  - numpy
+  - scipy
+  - biopython
